@@ -1,8 +1,7 @@
-// Replace these placeholders with your real links before sharing.
 export const contactLinks = {
-  email: 'your.email@example.com',
-  linkedin: 'https://www.linkedin.com/in/your-profile',
-  github: 'https://github.com/your-username',
+  email: 'vijendererra@gmail.com',
+  linkedin: 'https://www.linkedin.com/in/vijender-erra',
+  github: 'https://github.com/vijendererra',
   resume: '/resume.pdf',
 }
 

@@ -6,8 +6,8 @@ import { Section } from './section'
 
 const channels = [
   { label: 'Email', value: contactLinks.email, href: `mailto:${contactLinks.email}`, icon: Mail, external: false },
-  { label: 'LinkedIn', value: 'linkedin.com/in/your-profile', href: contactLinks.linkedin, icon: LinkedInIcon, external: true },
-  { label: 'GitHub', value: 'github.com/your-username', href: contactLinks.github, icon: GitHubIcon, external: true },
+  { label: 'LinkedIn', value: 'linkedin.com/in/vijender-erra', href: contactLinks.linkedin, icon: LinkedInIcon, external: true },
+  { label: 'GitHub', value: 'github.com/vijendererra', href: contactLinks.github, icon: GitHubIcon, external: true },
 ]
 
 export function Contact() {
